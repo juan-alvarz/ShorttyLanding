@@ -4,7 +4,7 @@ export const en = {
   htmlLang: 'en',
   title: 'Shortty, a free screenshot tool for macOS',
   description:
-    'Capture any part of your screen, mark it up and share it. Free and open source, no account, no ads, no tracking.',
+    'Capture any part of your screen or record it as a GIF, mark it up and share it. Free and open source, no account, no ads, no tracking.',
 
   nav: {
     capture: 'Capture',
@@ -20,7 +20,7 @@ export const en = {
   hero: {
     // The middle line gets a selection frame around it.
     headline: ['Point.', 'Drag.', 'Done.'],
-    lead: 'Shortty is a free screenshot tool for macOS. Grab any part of the screen, mark it up without flattening a thing, and send it on its way.',
+    lead: 'Shortty is a free screenshot tool for macOS. Grab any part of the screen or record it as a GIF, mark it up without flattening a thing, and send it on its way.',
     download: 'Download for Mac',
     install: 'How to install',
     hint: 'Drag anywhere up here to try a selection',
@@ -33,7 +33,7 @@ export const en = {
 
   capture: {
     label: 'Capture',
-    title: 'Ten ways to grab the screen.',
+    title: 'Thirteen ways to grab the screen.',
     lead: 'Everything lives in the menu bar, and every action can have its own global shortcut. You pick them; none are set out of the box.',
     items: [
       ['Region', 'Drag over an area. Space switches to clicking a window.'],
@@ -45,6 +45,9 @@ export const en = {
       ['Text', 'The text or QR code in an area goes straight to the clipboard.'],
       ['Lazy region', 'Pick the area, then a countdown runs before the shot.'],
       ['Lazy screen', 'A countdown, then the display under the pointer.'],
+      ['GIF region', 'Pick the area, then a countdown runs and that area is recorded.'],
+      ['GIF screen', 'A countdown, then the display under the pointer is recorded.'],
+      ['GIF window', 'A countdown, then the front window is recorded where it is.'],
       ['Reopen last', 'Brings back the latest capture with its edits, even after a relaunch.'],
     ],
   },
@@ -74,14 +77,17 @@ export const en = {
     label: 'And also',
     title: 'The small things that add up.',
     items: [
+      ['GIF recordings', 'Record up to 30 seconds, or stop sooner and keep what you have. Draw on it like a screenshot: arrows, text and blur go on every frame.'],
       ['Text Card', 'Drag over code, a terminal or a chat and it is redrawn as a window-like card, every word in the color it had. Syntax highlighting survives.'],
       ['Ruler', 'Point at anything to measure it. Lines run to the nearest edges with their length in pixels; hold 1 or 2 to measure one way.'],
       ['Quick card', 'Skip the editor when you want: a small card in the corner offers Copy, Save, Pin and Edit, then goes away on its own.'],
-      ['Recent captures', 'The last 20 captures keep their edits, even after a relaunch. Click one to keep working on it.'],
+      ['Recent captures', 'The last 20 captures keep their edits, even after a relaunch. Click one or step through with ‹ and ›; keep up to 50 if you like.'],
       ['Drag and drop', 'Drag the finished picture into any app or upload box. Nothing piles up in Downloads.'],
       ['Pin to screen', 'Float a capture above every window while you work from it.'],
       ['Gradient backdrop', 'Put the result on a gradient card with padding and a soft shadow, ready to post.'],
       ['Room to work', 'Draw or type past the edges of the screenshot and the canvas grows to fit.'],
+      ['Mouse pointer', 'Turn on one setting and the pointer is drawn into area, screen and active-window screenshots.'],
+      ['Report', 'If the editor misbehaves, record what happens and save it as a text file on your Mac. It logs clicks and key codes, never what you type.'],
       ['Private', 'Text is recognized on your Mac with Apple Vision and Live Text. Nothing leaves it.'],
     ],
   },

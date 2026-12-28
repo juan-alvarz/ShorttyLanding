@@ -1,92 +1,212 @@
 [
   {
-    "tag_name": "v1.3.3",
-    "name": "Shortty 1.3.3",
-    "published_at": "2026-10-27T19:32:44Z",
-    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.3",
-    "body": "- The ruler lets go of its copy of the screen as soon as you put it away.\n- The disk image script stops if a Shortty disk is already mounted, and detaches it if something fails.",
+    "tag_name": "v1.4.0",
+    "name": "Shortty 1.4.0",
+    "published_at": "2026-11-13T15:54:48Z",
+    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.4.0",
+    "body": "### What's new\r\n- **GIF recordings.** Three new actions: GIF Region, GIF Screen and GIF Window. A countdown runs, then Shortty records the area as a GIF: 10 frames a second, at the size you see on screen, with the pointer. Set the length in Settings → Shortcuts (5 seconds unless you change it), or end sooner with Stop Recording in the menu or the same shortcut again.\r\n- **Edit a GIF like a screenshot.** A recording opens in the editor and sits in the recent captures. Play or pause it (Space), stop on any frame with the slider, and draw with any tool: arrows, text, blur, the crop and the backdrop go on every frame. Copy, Save and drags hand over the GIF.\r\n- **Show the pointer in screenshots.** A new setting draws the mouse pointer into area, screen and active-window captures.\r\n- **Step through recent captures.** ‹ and › beside the strip open the next newer or older capture. Settings → Keep sets how many are kept, from 1 to 50.\r\n- **Double-click to type.** With Select, double-clicking empty space starts text there.\r\n- **Report.** Something misbehaves in the editor? Report, in the recent captures bar, records what happens until you stop it and saves a text file on your Mac (clicks and key codes, never what you type).\r\n\r\n### Fixed\r\n- Editor shortcuts no longer type into the app behind after you switch away and come back.\r\n- A selected picture no longer swallows clicks on pictures and text placed on top of it.\r\n- Dragging over an area with Select picks only what lies entirely inside the box, pictures included.\r\n- Recent captures: hovering highlights the right thumbnail, a wide capture no longer takes its neighbors' clicks, and a click between two thumbnails or on the date works.\r\n- A recent capture whose file can't be read shows a red \"!\" and stays until you delete it.\r\n\r\n### Also\r\n- The menu's \"Cancel Lazy Shot\" is now \"Cancel Countdown\", since GIFs use the same countdown.\r\n- Building it yourself: `Scripts/install.sh` installs one copy in `/Applications` for every account on the Mac.\r\n\r\n### Updating from 1.3.7\r\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept. The GIF actions have no shortcut until you record one in Settings → Shortcuts.\r\n\r\n### Install\r\n1. Download `Shortty-1.4.0.dmg` and drag Shortty into Applications.\r\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\r\n3. Allow Screen Recording when asked.\r\n\r\nRequires macOS 14 or later on Apple silicon.\r\n\r\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.4.0.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.4.0/Shortty-1.4.0.dmg"
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.3.7",
+    "name": "Shortty 1.3.7",
+    "published_at": "2026-11-02T21:15:10Z",
+    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.7",
+    "body": "### What's new\n- **Recent captures respond to every click.** Clicking or ⌘-clicking a thumbnail works the first time, even when the click moves a little. Before, a small wobble turned the click into a drag that went nowhere and swallowed the next clicks.\n- **Picking the open capture shows.** ⌘-clicking the capture that's already open now shows it as picked, like the others.\n- **Screen Recording asks again when it's lost.** If macOS stops recognizing Shortty's permission, the next capture shows the system prompt again instead of only opening System Settings.\n\n### Updating from 1.3.6\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.7.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Shortty-1.3.7.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.7/Shortty-1.3.7.dmg"
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.3.6",
+    "name": "Shortty 1.3.6",
+    "published_at": "2026-10-30T04:06:27Z",
+    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.6",
+    "body": "### What's new\n- **Dragged captures keep their edits.** Dragging a recent capture into another app now hands over the picture with everything you drew on it, exactly as its thumbnail shows. Edits you made a second ago come along too.\n- **Editor shortcuts work after visiting another app.** With the editor left open, switching to another app and back (or taking a new capture) no longer sends your keys, like T or A, to that other app. The area selector's Esc and Space work in that case too.\n- **Steadier recent captures strip.** The hover highlight and delete button no longer stick after a drag or while scrolling, and clicking the capture that's already open keeps its undo history.\n- **Version and release notes in Settings.** The app icon, name and version now sit at the top of Settings → General, and the version opens its release notes. The About tab is gone.\n\n### Updating from 1.3.5\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.6.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Shortty-1.3.6.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.6/Shortty-1.3.6.dmg"
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.3.5",
+    "name": "Shortty 1.3.5",
+    "published_at": "2026-10-29T03:48:41Z",
+    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.5",
+    "body": "### What's new\n- **Drag several recent captures at once.** In the recent captures strip, ⌘-click thumbnails to pick them, then drag any picked one to carry them all into another app. A plain click opens a capture and lets go of the picks.\n- **Aimed callouts stay on target.** When you drag out a callout's pointer, it stays where you dropped it as you add lines.\n- **More reliable thumbnails.** Clicking a recent capture opens it even when the editor isn't in front, a slightly shaky click no longer starts a drag, and the delete button follows the thumbnail under the pointer.\n\n### Updating from 1.3.4\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.5.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Shortty-1.3.5.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.5/Shortty-1.3.5.dmg"
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.3.4",
+    "name": "Shortty 1.3.4",
+    "published_at": "2026-10-29T02:58:59Z",
+    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.4",
+    "body": "### What's new\n- **Better callouts.** The pointer now curves smoothly out of the box and narrows to a small rounded tip. The box is a little tighter, and the pointer stays below it as you add lines.\n- **Aim text as you place it.** With the Text tool, press where the text goes, drag to what it points at, let go, and type.\n- **Pointed steps.** Numbered steps point from their lower-right corner. Drag the small handle to aim the pointer anywhere, or into the badge to remove it.\n- **Select several at once.** With the Select tool, drag over empty space to select every annotation in that area (pictures stay put). Then move, recolor, nudge or delete them together.\n- **About tab** in Settings with the app version, and a **Shortty Website** item in the menu bar menu.\n\n### Updating from 1.3.3\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.4.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Shortty-1.3.4.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.4/Shortty-1.3.4.dmg"
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.3.3",
+    "name": "Shortty 1.3.3",
+    "published_at": "2026-10-27T19:32:55Z",
+    "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.3",
+    "body": "### What's new\n- **Lighter Ruler.** The Ruler keeps a copy of the picture only while it's the active tool, so long scrolling captures no longer hold extra memory after you switch tools.\n\n### Updating from 1.3.2\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.3.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "Shortty-1.3.3.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.3/Shortty-1.3.3.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.3.2",
     "name": "Shortty 1.3.2",
-    "published_at": "2026-10-27T19:27:36Z",
+    "published_at": "2026-10-27T19:27:42Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.2",
-    "body": "- **Ruler** (`U`): point at something to measure it. Lines run to the nearest edges with their length in pixels; hold `1` or `2` to measure one way.\n- Shift+Control snaps pencil lines to 45° steps.\n- New artwork for the disk image window.",
+    "body": "### What's new\n- **Ruler.** A new editor tool (key **U**). Point at something and Shortty measures how far the same color runs sideways and up and down, in pixels: the gap between two lines, the width of a button. Hold **1** to measure only sideways, **2** only up and down.\n- **Straight lines at clean angles.** With the Pencil, Shift still draws a straight line; add Control to snap it to 0°, 45°, 90° and so on.\n- **A tidier install window.** The names under Shortty and Applications now sit centered in their tags.\n\n### Updating from 1.3.1\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.2.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.3.2.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.2/Shortty-1.3.2.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.3.1",
     "name": "Shortty 1.3.1",
-    "published_at": "2026-10-27T17:43:12Z",
+    "published_at": "2026-10-27T17:43:29Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.1",
-    "body": "- Shortty now ships as a styled disk image: open it and drag Shortty onto Applications.",
+    "body": "### What's new\n- **A new install window.** The disk image now opens to a clean, dark window: drag Shortty onto Applications and you're done. The disk also shows the Shortty icon.\n\n### Updating from 1.3.0\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.1.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.3.1.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.1/Shortty-1.3.1.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.3.0",
     "name": "Shortty 1.3.0",
-    "published_at": "2026-10-27T04:30:07Z",
+    "published_at": "2026-10-27T04:31:04Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.3.0",
-    "body": "- **Text Card** (`K`): drag over code, a terminal or a chat and it is redrawn as a clean, window-like card, every word in the color it had.",
+    "body": "### What's new\n- **Text Card.** A new editor tool (key **K**). Drag over code, a terminal or a chat, and Shortty redraws it as a clean, window-like card. Every word keeps the color it had, so syntax highlighting survives, and indentation is kept.\n- **Tune it before it opens.** Change the background, the text color, the size and the title bar (with its own title). Fix a word that was misread, or select some text and give it another color. **Create Card** (⌘Return) opens it as a new capture, ready to copy, save or share.\n- **Hidden stays hidden.** Text you blurred or erased, or cropped out, is never read into a card.\n\n### Updating from 1.2.2\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.3.0.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.3.0.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.3.0/Shortty-1.3.0.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.2.2",
     "name": "Shortty 1.2.2",
-    "published_at": "2026-10-27T03:56:53Z",
+    "published_at": "2026-10-27T03:56:59Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.2.2",
-    "body": "- Selection overlays follow your Mac's accent color, or a color you pick in Settings.",
+    "body": "### What's new\n- **Selection in your Mac's accent color.** The outline while you select an area, and the lazy shot countdown, now use the accent color from System Settings → Appearance instead of orange.\n- **Or pick your own.** Settings → General → Selection color. \"Use Accent Color\" goes back to the system's.\n\n### Updating from 1.2.1\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept.\n\n### Install\n1. Download `Shortty-1.2.2.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.2.2.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.2.2/Shortty-1.2.2.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.2.1",
     "name": "Shortty 1.2.1",
-    "published_at": "2026-10-26T22:53:34Z",
+    "published_at": "2026-10-26T22:54:37Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.2.1",
-    "body": "- **After a capture**: show the editor, a quick card or nothing, and optionally copy and save right away.",
+    "body": "### What's new\n- **Choose what happens after a capture.** Settings → After a capture: show the editor, a quick card in the corner of the screen, or nothing but a short notice. Two checkboxes also copy the capture to the clipboard and save it to your save folder right away. A failed save always tells you.\n- **Captures are copied by default.** Out of the box, a capture opens the editor and is already on the clipboard. Turn off Copy in Settings → After a capture if you'd rather not.\n\n### Updating from 1.2.0\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts and settings are kept. Copy after a capture starts on, so check Settings → After a capture if you don't want it.\n\n### Install\n1. Download `Shortty-1.2.1.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.2.1.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.2.1/Shortty-1.2.1.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.2.0",
     "name": "Shortty 1.2.0",
-    "published_at": "2026-10-25T00:48:50Z",
+    "published_at": "2026-10-25T00:49:45Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.2.0",
-    "body": "- New icon: a neon cat drawn with the viewfinder's corners.\n- While a window is open Shortty acts like a regular app, in the Dock and ⌘Tab.\n- Copy and Save say where the picture went.",
+    "body": "### What's new\n- **A real app while its window is open.** With the editor or Settings open, Shortty shows up in ⌘Tab and the Dock, ⌘, opens its Settings, and window managers like Rectangle can move it. ⌘W closes the window and Shortty keeps running in the menu bar.\n- **Copy and Save tell you where it went.** \"Copied to clipboard\", or \"Saved to ~/Downloads/shortty-….png\". Also from the quick card and pinned pictures.\n- **New icon.** A neon cat drawn with the viewfinder's corners, with the same outline in the menu bar.\n- **Open source.** Shortty is now under the MIT License.\n\n### Updating from 1.1.0\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and your shortcuts are kept. If Finder or the Dock still shows the old icon for a moment, macOS is refreshing its icon cache.\n\n### Install\n1. Download `Shortty-1.2.0.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.2.0.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.2.0/Shortty-1.2.0.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.1.0",
     "name": "Shortty 1.1.0",
-    "published_at": "2026-10-24T21:15:12Z",
+    "published_at": "2026-10-24T21:21:28Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.1.0",
-    "body": "- Each capture keeps its edits, and the recent captures show them.\n- No shortcuts are set out of the box: pick your own.\n- Press Esc twice to close the editor.",
+    "body": "### What's new\n- **Pick up where you left off.** Every capture keeps its drawings and crop as you work. Open another one from the recent captures bar, or reopen one tomorrow, and keep editing; nothing is flattened.\n- **Thumbnails show your edits.** The recent captures bar shows each capture the way you left it.\n- **Double Esc closes the editor.** A single Esc still goes back to the Select tool and never closes it.\n- **Crosshair while selecting a region**, even when another app is in front.\n- **No preset shortcuts.** Choose your own in Settings → Shortcuts, which now explains what each action does.\n\n### Updating from 1.0.0\nDrag the new Shortty into Applications and replace the old one. Screen Recording stays allowed, and shortcuts you already set are kept.\n\n### Install\n1. Download `Shortty-1.1.0.dmg` and drag Shortty into Applications.\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\n3. Allow Screen Recording when asked.\n\nRequires macOS 14 or later on Apple silicon.\n",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-1.1.0.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.1.0/Shortty-1.1.0.dmg"
+      }
+    ]
   },
   {
     "tag_name": "v1.0.0",
-    "name": "Shortty 1.0.0",
-    "published_at": "2026-10-22T22:30:56Z",
+    "name": "",
+    "published_at": "2026-10-23T15:55:16Z",
     "html_url": "https://github.com/juan-alvarz/Shortty/releases/tag/v1.0.0",
-    "body": "- First release: every kind of capture, an editor where nothing gets flattened, four editor layouts, the quick card and the recent captures bar.",
+    "body": "The first stable release of Shortty: a free, minimal screenshot tool for the macOS menu bar. No account, no tracking; text recognition runs on your Mac.\r\n\r\n### Highlights\r\n- **Capture:** region (⌘⇧9), window, screen, scrolling capture, lazy shots with a countdown (⌘⇧8), and text or QR codes straight to the clipboard.\r\n- **Annotate:** arrows, text callouts, shapes, numbered steps, blur and erase, spotlight, magnifier, crop and Live Text. Everything stays editable.\r\n- **Your layout:** four editor layouts (Classic, Two rows, Sidebars, Canvas first), or a quick card after each capture.\r\n- **Share fast:** copy, save, drag into any app, or pin the result above all windows. Your last 20 captures are a click away.\r\n\r\n### Install\r\n1. Download `Shortty-1.0.0.dmg` and drag Shortty into Applications.\r\n2. The first time you open it, macOS can't verify the developer. Go to System Settings → Privacy & Security, scroll down, and click **Open Anyway**.\r\n3. Allow Screen Recording when asked (System Settings → Privacy & Security → Screen & System Audio Recording).\r\n\r\nRequires macOS 14 or later on Apple silicon.",
     "draft": false,
     "prerelease": false,
-    "assets": []
+    "assets": [
+      {
+        "name": "Shortty-v1.0.0.dmg",
+        "browser_download_url": "https://github.com/juan-alvarz/Shortty/releases/download/v1.0.0/Shortty-v1.0.0.dmg"
+      }
+    ]
   }
 ]
