@@ -1,0 +1,26 @@
+---
+import { getImage } from 'astro:assets';
+import video4k from '../assets/showcase-4k.mp4';
+import video1080 from '../assets/showcase-1080p.mp4';
+import posterFrame from '../assets/showcase-poster.png';
+import { useTranslations } from '../i18n';
+
+const t = useTranslations(Astro.currentLocale).video;
+const poster = await getImage({ src: posterFrame, format: 'webp' });
+---
+<section class="band dark" id="video">
+  <div class="wrap">
+    <span class="label">{t.label}</span>
+    <h2>{t.title}</h2>
+    <p class="lead">{t.lead}</p>
+    <!-- Nothing but the poster loads until someone presses play. -->
+    <video controls playsinline preload="none" poster={poster.src} width="3840" height="2160" aria-label={t.alt}>
+      <source src={video1080} type="video/mp4" media="(max-width: 900px)" />
+      <source src={video4k} type="video/mp4" />
+    </video>
+  </div>
+</section>
+
+<style>
+  video { display: block; width: 100%; height: auto; margin-top: 56px; }
+</style>

@@ -15,6 +15,8 @@ pnpm screenshot  # build, then save screenshots/ (needs Playwright with Chromium
 - `src/pages/index.astro`: the page, a list of sections in order.
 - `src/components/`: one file per section. Each has its markup, a scoped `<style>` and, where needed, a `<script>`.
   - `Hero.astro`: nav, headline and the drag-to-select demo.
+  - `Video.astro`: the showcase video, in 4K and in 1080p for small screens. GitHub refuses files over 100 MB, so encode
+    a new one below that.
   - `Specs.astro`, `Capture.astro`, `Edit.astro`, `Extras.astro`, `Layouts.astro`, `Install.astro`, `Footer.astro`.
 - `src/i18n/`: all page copy (`en.ts`). To add a language, copy `en.ts`, translate it, and register it in
   `src/i18n/index.ts` and `astro.config.mjs`.
