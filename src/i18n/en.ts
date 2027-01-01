@@ -31,6 +31,13 @@ export const en = {
 
   specs: ['macOS 14+', 'Apple silicon', 'Swift 6', '0 dependencies', 'MIT license', 'No account', 'No ads', 'No tracking'],
 
+  video: {
+    label: 'Video',
+    title: 'See it work.',
+    lead: 'A minute and a half, from the first capture to the finished picture.',
+    alt: 'Shortty showcase video: capturing, marking up, Text Card, Capture Text, scrolling captures, GIFs and the editor layouts',
+  },
+
   capture: {
     label: 'Capture',
     title: 'Thirteen ways to grab the screen.',
